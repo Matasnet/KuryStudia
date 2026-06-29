@@ -1,0 +1,6 @@
+streamlit
+ultralytics
+openai
+opencv-python
+moviepy
+pandas
